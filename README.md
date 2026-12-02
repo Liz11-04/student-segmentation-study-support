@@ -19,6 +19,7 @@ Keen but hesitant to ask (21%) later.
 - Recalled dropout consideration: 59.7% (lowest access) versus 24.2% (highest); in a
   logistic regression only rural residence stood out (odds ratio 3.2).
 - Four personas found with k-means (k = 4); 12 pre-planned tests with Holm correction.
+- BA deliverables: charter, stakeholder map and RACI, as-is and to-be, traceability matrix, options analysis, RAID log, roadmap with decision gates, KPI plan.
 
 ## What is in this repository
 | Folder | Contents |
@@ -28,6 +29,7 @@ Keen but hesitant to ask (21%) later.
 | dashboard/ | Power BI file, PDF export and screenshots |
 | sql/ | MySQL scripts: load and checks, indices, test cross-checks, segment view |
 | data/ | Summary tables (no respondent-level data) |
+| ba deliverables/ | Eight page PDF |
 
 ## Method in brief
 Data cleaning; a difficulty index (Cronbach's alpha 0.80) and an
